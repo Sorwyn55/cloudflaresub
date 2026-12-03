@@ -1,0 +1,16 @@
+# App Store download and on-demand resources (conservative)
+# Updated: 2026-12-03
+# Exact hosts only; excludes account, purchase, search and broad Apple/CDN suffixes.
+# Apple reference: https://support.apple.com/101555
+# Dispatch observed in user logs; CDN/ODR candidates from community rules and host naming.
+# Actual coverage requires device traffic validation.
+# Egern: import as rule set with DIRECT; optionally use local DNS.
+domain_set:
+  - downloaddispatch.itunes.apple.com
+  - iosapps.itunes.apple.com
+  - iosapps-ssl.itunes.apple.com
+  - osxapps.itunes.apple.com
+  - osxapps-ssl.itunes.apple.com
+  - apps.mzstatic.com
+  - odr.itunes.apple.com
+  - odr-ssl.itunes.apple.com
