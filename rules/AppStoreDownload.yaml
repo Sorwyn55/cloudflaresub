@@ -1,6 +1,7 @@
 # App Store download and on-demand resources (conservative)
-# Updated: 2026-12-03
+# Updated: 2026-12-06
 # Exact hosts only; excludes account, purchase, search and broad Apple/CDN suffixes.
+# Includes observed update-related candidates for direct-routing tests; not confirmed package CDN hosts.
 # Apple reference: https://support.apple.com/101555
 # Dispatch observed in user logs; CDN/ODR candidates from community rules and host naming.
 # Actual coverage requires device traffic validation.
@@ -14,3 +15,5 @@ domain_set:
   - apps.mzstatic.com
   - odr.itunes.apple.com
   - odr-ssl.itunes.apple.com
+  - amp-api-updates.apps.apple.com
+  - xp.apple.com
