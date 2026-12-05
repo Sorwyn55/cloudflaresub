@@ -16,3 +16,6 @@ DOMAIN,odr.itunes.apple.com
 DOMAIN,odr-ssl.itunes.apple.com
 DOMAIN,amp-api-updates.apps.apple.com
 DOMAIN,xp.apple.com
+# Experimental: store configuration and certificate validation; test download startup latency.
+DOMAIN,bag.itunes.apple.com
+DOMAIN,ocsp2.apple.com
