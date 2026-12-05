@@ -17,3 +17,6 @@ domain_set:
   - odr-ssl.itunes.apple.com
   - amp-api-updates.apps.apple.com
   - xp.apple.com
+# Experimental: store configuration and certificate validation; test download startup latency.
+  - bag.itunes.apple.com
+  - ocsp2.apple.com
