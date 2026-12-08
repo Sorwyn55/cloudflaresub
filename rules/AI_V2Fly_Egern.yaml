@@ -1,5 +1,6 @@
 # Upstream: https://github.com/v2fly/domain-list-community/blob/master/data/category-ai-!cn
 # Snapshot: 2026-11-20; includes resolved recursively, deduplicated.
+# Incremental upstream update: 2026-12-04 (Meta AI, Gemma, OpenAI; applied 2026-12-08).
 # IMPORTANT: Static snapshot. Upstream changes do NOT update these files automatically.
 # Category name is a classification, not a requirement for routing or a country assurance.
 # Egern remote Rule Set (add as Rules > Rule Set; assign AI policy in app)
@@ -27,6 +28,8 @@ domain_set:
   - "notebooklm-pa.googleapis.com"
   - "notebooklm.googleapis.com"
   - "o1158394.ingest.us.sentry.io"
+  - "o207216.ingest.sentry.io"
+  - "o207216.ingest.us.sentry.io"
   - "o33249.ingest.sentry.io"
   - "o33249.ingest.us.sentry.io"
   - "openai.qualtrics.com"
@@ -43,9 +46,11 @@ domain_set:
   - "webchannel-alkalimakersuite-pa.clients6.google.com"
 domain_suffix_set:
   - "agentclientprotocol.com"
+  - "ai.meta.com"
   - "ai.studio"
   - "aicode.googleapis.com"
   - "aida.googleapis.com"
+  - "aidemos.meta.com"
   - "aisandbox-pa.googleapis.com"
   - "aistudio.google.com"
   - "ant.dev"
@@ -131,6 +136,7 @@ domain_suffix_set:
   - "gemini.google"
   - "gemini.google.com"
   - "gemini.gstatic.com"
+  - "gemma.ai"
   - "generativeai.google"
   - "generativelanguage.googleapis.com"
   - "githubcopilot.com"
@@ -157,6 +163,7 @@ domain_suffix_set:
   - "labstailwind.pa.googleapis.com"
   - "langchain.com"
   - "liveperson.net"
+  - "llama.com"
   - "lmstudio.ai"
   - "lovart.ai"
   - "lpsnmedia.net"
@@ -190,6 +197,7 @@ domain_suffix_set:
   - "openai.com"
   - "openai.com.cdn.cloudflare.net"
   - "openai.org"
+  - "openaimerge.com"
   - "openart.ai"
   - "openclaw.ai"
   - "opencode.ai"
@@ -205,6 +213,7 @@ domain_suffix_set:
   - "proactivebackend-pa.googleapis.com"
   - "qoder.com"
   - "robinfrontend-pa.googleapis.com"
+  - "searchgpt.com"
   - "sider.ai"
   - "sora.com"
   - "spicywriter.com"
@@ -217,6 +226,7 @@ domain_suffix_set:
   - "tripo3d.ai"
   - "turn.livekit.cloud"
   - "typesafe.ai"
+  - "vibes.ai"
   - "windsurf.build"
   - "windsurf.com"
   - "x.ai"
